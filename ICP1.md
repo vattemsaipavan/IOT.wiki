@@ -41,4 +41,8 @@ Program code is written defining the required inputs and outputs in the Arduino 
 
 Red LED starts blinking first. After few seconds RED LED turns off and yellow LED blinks. Then after the yellow LED turns off and the green LED will start blinking. This process continues.
 
+![](https://github.com/vattemsaipavan/IOT/blob/master/ICP1/Documentation/Output1.jpeg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/ICP1/Documentation/Output2.jpeg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/ICP1/Documentation/Output3.jpeg)
+
 Video Link: [https://youtu.be/p_iHT5iYSLE](https://youtu.be/p_iHT5iYSLE)
