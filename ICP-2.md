@@ -1,4 +1,4 @@
-**Title : Weather Station**
+**Title : Weather Station Monitor using Arduino and ThingSpeak**
 
 **Components:**
 
