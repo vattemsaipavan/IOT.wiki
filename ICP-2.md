@@ -25,4 +25,4 @@ For this entire system, we should connect buzzer and the buzzer should have diff
 ![](https://github.com/vattemsaipavan/IOT/blob/master/ICP_2/Documentation/Image%202.jpeg)
 ![](https://github.com/vattemsaipavan/IOT/blob/master/ICP_2/Documentation/thinkspeak%20data.PNG)
 
-**Video Link: ** [https://youtu.be/N0ZPlRRbmoU](https://youtu.be/N0ZPlRRbmoU)
+**Video Link:** [https://youtu.be/N0ZPlRRbmoU](https://youtu.be/N0ZPlRRbmoU)
