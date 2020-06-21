@@ -1,0 +1,27 @@
+**Title : Affects of temperature on gas concentration in air using Arduino and ThingSpeak**
+
+**Components:**
+
+* Arduino
+* Temperature and humidity sensor
+* MQ135 Air Quality Sensor
+* WiFi module
+* Bread board
+* Connecting wires
+
+**Procedure:**
+
+First we should code the display of LCD and later on connect Temperature and Humidity sensor separately and check their results. After checking the response from sensor,the next part is to connect wifi module to sensor and check the collective response in thingspeak.
+
+After this we have to collect sensor data and check the response in LCD, and should connect this system with wifi module and should check the result in thingspeak, we should give sensor separate field,so we could check the response of each correctly. you can check the output,connections and thingspeak response of these sensors in following images, 
+conclusion
+
+For this entire system, we should connect buzzer and the buzzer should have different sounds for each sensor and when the level crosses the buzzer should on.This is how we can monitor weather with this weather station system.
+
+**Outputs:**
+
+![](https://github.com/vattemsaipavan/IOT/blob/master/ICP_2/Documentation/Image%201.jpeg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/ICP_2/Documentation/Image%202.jpeg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/ICP_2/Documentation/thinkspeak%20data.PNG)
+
+**Video Link:** [https://youtu.be/N0ZPlRRbmoU](https://youtu.be/N0ZPlRRbmoU)
