@@ -23,6 +23,7 @@ Unhealthy to Sensitive Groups: 100 -150 ppm
 Unhealthy: 150 above
 
 By this we observed relation between Temperature and Air Quality is that the air quality gets reduces with the rise of high temperature.
+
 **Outputs:**
 
 ![](https://github.com/vattemsaipavan/IOT/blob/master/ICP_2/Documentation/Image%201.jpeg)
