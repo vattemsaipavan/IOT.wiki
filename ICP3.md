@@ -11,13 +11,18 @@
 
 **Procedure:**
 
-First we should code the display of LCD and later on connect Temperature and Humidity sensor separately and check their results. After checking the response from sensor,the next part is to connect wifi module to sensor and check the collective response in thingspeak.
+First we should code the display of LCD and later on connect Temperature & Humidity and MQ135 Gas sensor separately and check their results. After checking the response from sensor,the next part is to connect wifi module to sensor and check the collective response in thingspeak.
 
 After this we have to collect sensor data and check the response in LCD, and should connect this system with wifi module and should check the result in thingspeak, we should give sensor separate field,so we could check the response of each correctly. you can check the output,connections and thingspeak response of these sensors in following images, 
-conclusion
 
-For this entire system, we should connect buzzer and the buzzer should have different sounds for each sensor and when the level crosses the buzzer should on.This is how we can monitor weather with this weather station system.
+**Conclusion:**
+For this entire system, we set different conditions for air quality follows,
+Good: 1 - 50 ppm
+Moderate: 50 - 100 ppm
+Unhealthy to Sensitive Groups: 100 -150 ppm
+Unhealthy: 150 above
 
+By this we observed relation between Temperature and Air Quality is that the air quality gets reduces with the rise of high temperature.
 **Outputs:**
 
 ![](https://github.com/vattemsaipavan/IOT/blob/master/ICP_2/Documentation/Image%201.jpeg)
