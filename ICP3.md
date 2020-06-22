@@ -27,7 +27,7 @@ By this we observed relation between Temperature and Air Quality is that the air
 **Outputs:**
 
 
-![](https://github.com/vattemsaipavan/IOT/blob/master/ICP3/Documentation/01.jpeg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/ICP3/Documentation/O1.jpeg)
 ![](https://github.com/vattemsaipavan/IOT/blob/master/ICP3/Documentation/thingspick.jpeg)
 
-**Video Link:** [https://youtu.be/N0ZPlRRbmoU](https://youtu.be/N0ZPlRRbmoU)
+**Video Link:** [https://youtu.be/ZR8lOTyr6tI](https://youtu.be/ZR8lOTyr6tI)
