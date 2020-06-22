@@ -4,4 +4,6 @@ Welcome to the IOT wiki!
 
 **ICP2 Wiki Page** - [https://github.com/vattemsaipavan/IOT/wiki/ICP-2](https://github.com/vattemsaipavan/IOT/wiki/ICP-2)
 
-**ICP2 Wiki Page** - [https://github.com/vattemsaipavan/IOT/wiki/ICP3](https://github.com/vattemsaipavan/IOT/wiki/ICP3)
+**ICP3 Wiki Page** - [https://github.com/vattemsaipavan/IOT/wiki/ICP3](https://github.com/vattemsaipavan/IOT/wiki/ICP3)
+
+**ICP4 Wiki Page** - [https://github.com/vattemsaipavan/IOT/wiki/ICP4](https://github.com/vattemsaipavan/IOT/wiki/ICP4)
