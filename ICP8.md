@@ -9,9 +9,9 @@ For the ICP 8, we had to work with Node-red. The lecture explored some of the im
 
 **Change Node**
 
-The change node allows user to change a message payload or add new properties on the existing ones. To demonstrate this, like the lecture, we inserted an inject node with msg,payload hello. Then we inserted a switch node where the rule was to set msg.payload to "this is not being analyzed". Finally, we connect the change node with a debug node.
+The change node allows user to change a message payload or add new properties on the existing ones. ![https://github.com/vattemsaipavan/IOT/blob/master/ICP8/Screenshot/Change%20Node.PNG]
+To demonstrate this, like the lecture, we inserted an inject node with msg,payload hello. Then we inserted a switch node where the rule was to set msg.payload to "this is not being analyzed". Finally, we connect the change node with a debug node.
 
-![https://github.com/vattemsaipavan/IOT/blob/master/ICP8/Screenshot/Change%20Node.PNG]
 
 
 **Random Number Generator**
@@ -27,4 +27,4 @@ The purpose of the range node is to linearly scale an input value. To demonstrat
 **HTTP**:
 The purpose of this Node is to call the latest version of the website Node.org by using the GET funtionality which was encrypted UTF 8
 
-https://github.com/vattemsaipavan/IOT/blob/master/ICP8/Screenshot/http.PNG
+![](https://github.com/vattemsaipavan/IOT/blob/master/ICP8/Screenshot/http.PNG)
