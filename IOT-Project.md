@@ -38,6 +38,19 @@ The Lab assignment is based on Smart IOT system that will have the capability of
 16. All the sensors data has been visualized and shown in adafruit (refer the below images).
 17. We have also used MIT to develop an android application which controls all the sensors and notify the sensor data to the user in the application.
 
+### Work Distribution:
+### Akhil Kanugolu & Vattem Sai Pavan
+1. Worked on the integration of the Temperature, barometer meter, MQ135 sensors and plotted graphs and displayed in the adafruit
+2. Worked on the wifi module to transfer data to thingspeak
+3. Implemented Temperature, barometer meter, MQ135 sensors data in MIT Inventor application
+4. Integrated the buzzer for all the sensors
+5. Added Bluetooth sensor for implementation of the MIT App Inventor 
+### Jagadeesh Maroju & Pavan Yannamaneni        
+1. Implemented the Light Sensor and integrated the Dust sensor module and plotted graphs in the thingspeak data.
+2. Displayed all the Sensor results on LCD Screen
+3. Implemented Light Sensor and Dust sensor in MIT Inventor application
+4. Indicating the LED lights toggling for all the sensors
+5. Documentation of all the modules
 
 ### Outputs:
 ![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.25.14%20PM%20(1).jpeg)
