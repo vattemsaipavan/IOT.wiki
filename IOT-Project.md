@@ -1,9 +1,27 @@
+# Team 3
+
+**Video Link-[https://youtu.be/Zd8mtHTogzU](https://youtu.be/Zd8mtHTogzU)**
+
 ### Team Members:
 
 * Akhil Kanugolu           - 16297766
 * Vattem Sai Pavan         - 16296461
 * Jagadeesh Maroju         - 16297112
 * Pavan Yannamaneni        - 16301933
+
+### Work Distribution:
+### Akhil Kanugolu & Vattem Sai Pavan
+1. Worked on the integration of the Temperature, barometer meter, MQ135 sensors and plotted graphs and displayed in the adafruit
+2. Worked on the wifi module to transfer data to thingspeak
+3. Implemented Temperature, barometer meter, MQ135 sensors data in MIT Inventor application
+4. Integrated the buzzer for all the sensors
+5. Added Bluetooth sensor for implementation of the MIT App Inventor 
+### Jagadeesh Maroju & Pavan Yannamaneni        
+1. Implemented the Light Sensor and integrated the Dust sensor module and plotted graphs in the thingspeak data.
+2. Displayed all the Sensor results on LCD Screen
+3. Implemented Light Sensor and Dust sensor in MIT Inventor application
+4. Indicating the LED lights toggling for all the sensors
+5. Documentation of all the modules
 
 
 ### Use case:
@@ -46,19 +64,7 @@ The Lab assignment is based on a Smart IOT system that will have the capability 
 16. All the sensors' data has been visualized and shown in adafruit (refer to the below images).
 17. We have also used MIT to develop an android application that controls all the sensors and notify the sensor data to the user in the application.
 
-### Work Distribution:
-### Akhil Kanugolu & Vattem Sai Pavan
-1. Worked on the integration of the Temperature, barometer meter, MQ135 sensors and plotted graphs and displayed in the adafruit
-2. Worked on the wifi module to transfer data to thingspeak
-3. Implemented Temperature, barometer meter, MQ135 sensors data in MIT Inventor application
-4. Integrated the buzzer for all the sensors
-5. Added Bluetooth sensor for implementation of the MIT App Inventor 
-### Jagadeesh Maroju & Pavan Yannamaneni        
-1. Implemented the Light Sensor and integrated the Dust sensor module and plotted graphs in the thingspeak data.
-2. Displayed all the Sensor results on LCD Screen
-3. Implemented Light Sensor and Dust sensor in MIT Inventor application
-4. Indicating the LED lights toggling for all the sensors
-5. Documentation of all the modules
+
 
 ### MIT App Inventor
 This is used to make the companion app for the project. With the app inventor, we can make utilization of various data provided by the sensor and display it on our app on the smartphone.
@@ -90,4 +96,3 @@ The Adafruit Dashboard allows you to visualize data that we received data from T
 
 
 
-**Video Link-[https://youtu.be/Zd8mtHTogzU](https://youtu.be/Zd8mtHTogzU)**
