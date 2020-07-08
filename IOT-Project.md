@@ -81,11 +81,11 @@ The Adafruit Dashboard allows you to visualize data that we received data from T
 ![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/11.jpg)
 ![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/12.jpg)
 ![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/13.jpg)
-![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/14.jpg)
-![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/15.jpg)
-![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/16.jpg)
-![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/17.jpg)
-![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/18.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/14.jpeg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/15.jpeg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/16.jpeg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/17.jpeg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/18.jpeg)
 
 
 
