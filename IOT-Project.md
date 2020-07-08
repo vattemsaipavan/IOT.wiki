@@ -68,6 +68,26 @@ The Adafruit Dashboard allows you to visualize data that we received data from T
 
 ### Outputs:
 
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/1.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/2.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/3.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/4.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/5.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/6.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/7.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/8.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/9.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/10.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/11.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/12.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/13.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/14.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/15.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/16.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/17.jpg)
+![](https://github.com/vattemsaipavan/IOT/blob/master/Exam1/Documentation/18.jpg)
+
+
 
 
 **Video Link-[https://youtu.be/Zd8mtHTogzU](https://youtu.be/Zd8mtHTogzU)**
