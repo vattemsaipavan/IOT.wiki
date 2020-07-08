@@ -12,5 +12,8 @@ Welcome to the IOT wiki!
 
 **ICP6 Wiki Page** - [https://github.com/vattemsaipavan/IOT/wiki/ICP6](https://github.com/vattemsaipavan/IOT/wiki/ICP6)
 
+**ICP7 Wiki Page** - [https://github.com/vattemsaipavan/IOT/wiki/ICP7](https://github.com/vattemsaipavan/IOT/wiki/ICP7)
 
-https://github.com/vattemsaipavan/IOT/wiki/IOT-Project
+**ICP8 Wiki Page** - [https://github.com/vattemsaipavan/IOT/wiki/ICP8](https://github.com/vattemsaipavan/IOT/wiki/ICP8)
+
+**Project-Based Exam** - [https://github.com/vattemsaipavan/IOT/wiki/IOT-Project](https://github.com/vattemsaipavan/IOT/wiki/IOT-Project)
