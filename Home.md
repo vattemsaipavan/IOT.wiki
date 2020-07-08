@@ -11,3 +11,6 @@ Welcome to the IOT wiki!
 **ICP5 Wiki Page** - [https://github.com/vattemsaipavan/IOT/wiki/ICP5](https://github.com/vattemsaipavan/IOT/wiki/ICP5)
 
 **ICP6 Wiki Page** - [https://github.com/vattemsaipavan/IOT/wiki/ICP6](https://github.com/vattemsaipavan/IOT/wiki/ICP6)
+
+
+https://github.com/vattemsaipavan/IOT/wiki/IOT-Project
