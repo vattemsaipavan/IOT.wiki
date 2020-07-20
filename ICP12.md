@@ -54,3 +54,6 @@ Below is the output for the children's playing audio file. It is giving 99% for 
 CONCLUSION:
 
 In this module, we learned how to make use of the pre-trained models for audio classification and provide the additional new classes to the trained model to make the model detect the lung sounds.
+
+
+**Video Link** - [https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f91ed3ee-54c2-4e79-af7d-abfd0184e5c7](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f91ed3ee-54c2-4e79-af7d-abfd0184e5c7)
