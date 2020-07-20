@@ -54,3 +54,6 @@ In this assignment, we are going to do the Object detection with Machine Learnin
 **CONCLUSION:**
 
 In this module, we learned how to make use of the pre-trained models like Yolo by OpenCV for the detection of objects in the image using Python.
+
+
+**Video Link** - [https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=4bdab1a3-7eaf-4f91-a15e-abfd01833fb8](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=4bdab1a3-7eaf-4f91-a15e-abfd01833fb8)
