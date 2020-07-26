@@ -28,6 +28,7 @@ For this, we need to drag and drop the SAY TEXT icon and configure the message a
 For this task we need to add the python blog initially later we need to add these 2 line code in function onInput_onStart()
 
 ttsProxy = ALProxy("ALTextToSpeech")
+
 ttsProxy.say("Greeting message from Python Script") // here we are displaying the message
 
 ![](https://github.com/akhilkanugolu/IOT/blob/master/ICP13/Screenshots/2.PNG)
